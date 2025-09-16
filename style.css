@@ -1,0 +1,39 @@
+body {
+  background-image: url("https://www.shutterstock.com/shutterstock/videos/3853936677/thumb/10.jpg?ip=x480");
+
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+div {
+  background-color: #bfd4eaff;
+  padding: 10px;
+  border-radius: 20px;
+}
+h1 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 200px;
+}
+
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
